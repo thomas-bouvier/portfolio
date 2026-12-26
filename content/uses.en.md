@@ -29,9 +29,9 @@ I am somewhat opposed to making this page, since I want people to want less, not
 
 ## Mobile Apps
 
-I download most of my apps from the [Neo Store](https://f-droid.org/packages/com.machiav3lli.fdroid/). I don't use any app from Google, as they are bloated and include spywares.
+I download most of my apps from [F-Droid](https://f-droid.org/en/). I don't use any app from Google as they are typically bad and bloated.
 
-- Basic utilities: Fossify Contacts, Fossify Phone, Fossify File Manager, Fossify Calendar, Fossify SMS Messenger, WeatherMaster, [OSS Document Scanner](https://ossdocumentscanner.akylas.fr/).
+- Basic utilities: Fossify Contacts, Fossify Phone, Fossify File Manager, Fossify Calendar, Fossify SMS Messenger, [OSS Document Scanner](https://ossdocumentscanner.akylas.fr/).
 - Messages: [Signal](https://signal.org/download/)
 - Spam filter: [Saracroche](https://saracroche.org/)
 - OTP for 2FA authentication: [Stratum](https://stratumauth.com/)
@@ -50,6 +50,7 @@ I download most of my apps from the [Neo Store](https://f-droid.org/packages/com
 - Pictures: [ReFra](https://github.com/IacobIonut01/ReFra) gallery app and [Immich](https://immich.app/) for archiving pictures.
 - SSH app: [Haven](https://glasshaven.github.io/Haven/) to access my servers on the go.
 - Music player: [Music Assistant](https://www.music-assistant.io/)
+- YouTube : [https://m.youtube.com/](https://m.youtube.com/) as a PWA.
 
 ## Desktop Apps
 
@@ -58,6 +59,8 @@ I download most of my apps from the [Neo Store](https://f-droid.org/packages/com
 - Socials: [mu.social](https://mu.social/) as a Bluesky client and [phanpy](https://phanpy.social/) as a Mastodon client
 - Notes: [Obsidian](https://obsidian.md/)
 - Slides: [Reveal.js](https://revealjs.com/)
+- Music player: [Sustain](https://open-sustain.github.io/sustain/) (also very useful for XDJ Rekordbox exports)
+- PDF viewer: [MJ PDF](https://mudlej.com/projects/mj-pdf/)
 - Notebooks: [marimo](https://marimo.io/)
 - Browser: [Librewolf](https://librewolf.net/). I use the following extensions: [DarkReader](https://darkreader.org/), [Consent-O-Matic](https://consentomatic.au.dk/), [Ophirophox](https://ophirofox.ophir.dev/), [Iridium](https://github.com/ParticleCore/Iridium)
 - File transfers: [LocalSend](https://localsend.org/)
@@ -68,7 +71,7 @@ I download most of my apps from the [Neo Store](https://f-droid.org/packages/com
     - Emacs, you'll find [my config](https://github.com/thomas-bouvier/my-dotfiles/tree/main/emacs) on GitHub ;
     - [VSCodium](https://vscodium.com/), a VSCode build with telemetry disabled
 - Shell synchronisation: [Atuin](https://atuin.sh/)
-- AI harness: I am using [OpenCode](https://opencode.ai/) inside [CoiPond](https://coipond.ai/) (and you should too)
+- AI harness: I am using [OpenCode](https://opencode.ai/) inside [Coi](https://coipond.ai/) (and you should too)
 
 ## Services
 
@@ -78,7 +81,7 @@ I pay for the following services:
 - Notes: [Obsidian Sync](https://obsidian.md/sync)
 - Search Engine: [Kagi](https://kagi.com/settings?p=billing_plan)
 - Password Manager: [Bitwarden](https://bitwarden.com/)
-- AI models: [Mistral Pro](https://mistral.ai/pricing/)
+- AI models: an open weights model via [Scaleway Generative APIs](https://www.scaleway.com/en/generative-apis/)
 - VPN: [Tailscale + Mullvad](https://tailscale.com/mullvad)
 - Backups: I backup my NASes using [C2 Storage](https://c2.synology.com/en-global/storage/overview)
 

@@ -29,11 +29,11 @@ Je fais cette page pour rediriger facilement les personnes qui me posent des que
 
 ## Applications mobiles
 
-Je télécharge la plupart de mes applications sur le [Neo Store](https://f-droid.org/packages/com.machiav3lli.fdroid/). Je n'utilise pas d'application Google, étant donné qu'elles s'immiscent un peu trop dans ma vie privée.
+Je télécharge la plupart de mes applications sur [F-Droid](https://f-droid.org/fr/). Je n'utilise pas d'application Google étant donné qu'elles sont mauvaises (en plus de s'immiscer dans la vie privée des gens).
 
-- Utilitaires basiques : Fossify Contacts, Fossify Phone, Fossify File Manager, Fossify Calendar, Fossify SMS Messenger, WeatherMaster, [OSS Document Scanner](https://ossdocumentscanner.akylas.fr/).
+- Utilitaires basiques : Fossify Contacts, Fossify Phone, Fossify File Manager, Fossify Calendar, Fossify SMS Messenger, [OSS Document Scanner](https://ossdocumentscanner.akylas.fr/).
 - Messages : [Signal](https://signal.org/download/)
-- Filtre spam : [Saracroche](https://saracroche.org/)
+- Filtre spam : [Saracroche](https://saracroche.org/fr/)
 - Authentification à 2 facteurs : [Stratum](https://stratumauth.com/)
 - Emails : [Thunderbird](https://www.thunderbird.net/fr/mobile/)
 - Social : [Mu](https://eurosky.tech/products/#mu) comme client Bluesky et [phanpy](https://phanpy.social/) comme client Mastodon.
@@ -48,8 +48,9 @@ Je télécharge la plupart de mes applications sur le [Neo Store](https://f-droi
 - Launcher : [Niagara Launcher](https://niagaralauncher.app/)
 - Transferts de fichiers : [LocalSend](https://localsend.org/)
 - Photos : [ReFra](https://github.com/IacobIonut01/ReFra) comme galerie photo et [Immich](https://immich.app/) pour l'archivage.
-- Appli SSH: [Haven](https://glasshaven.github.io/Haven/fr) pour accéder à mes serveurs en déplacement.
-- Lecteur de musique: [Music Assistant](https://www.music-assistant.io/)
+- Appli SSH : [Haven](https://glasshaven.github.io/Haven/fr) pour accéder à mes serveurs en déplacement.
+- Lecteur de musique : [Music Assistant](https://www.music-assistant.io/)
+- YouTube : [https://m.youtube.com/](https://m.youtube.com/) en PWA.
 
 ## Applications de bureau
 
@@ -58,9 +59,11 @@ Je télécharge la plupart de mes applications sur le [Neo Store](https://f-droi
 - Social : [mu.social](https://mu.social/) comme client Bluesky et [phanpy](https://phanpy.social/) comme client Mastodon
 - Notes : [Obsidian](https://obsidian.md/)
 - Diapositives : [Reveal.js](https://revealjs.com/)
+- Lecteur de musique : [Sustain](https://open-sustain.github.io/sustain/) (très utile aussi pour les exports XDJ Rekordbox)
+- Lecteur de PDFs : [MJ PDF](https://mudlej.com/projects/mj-pdf/)
 - Notebooks : [marimo](https://marimo.io/)
 - Navigateur : [Librewolf](https://librewolf.net/). J'utilise les extensions suivantes : [DarkReader](https://darkreader.org/), [Consent-O-Matic](https://consentomatic.au.dk/), [Ophirophox](https://ophirofox.ophir.dev/), [Iridium](https://github.com/ParticleCore/Iridium).
-- Transferts de fichiers : [LocalSend](https://localsend.org/)
+- Transferts de fichiers : [LocalSend](https://localsend.org/fr)
 
 # Développement
 
@@ -68,7 +71,7 @@ Je télécharge la plupart de mes applications sur le [Neo Store](https://f-droi
     - Emacs, [ma configuration](https://github.com/thomas-bouvier/my-dotfiles/tree/main/emacs) est disponible sur GitHub ;
     - [VSCodium](https://vscodium.com/), une version de VSCode sans télémétrie
 - Synchronisation du shell : [Atuin](https://atuin.sh/)
-- Harnais IA: j'utilise [OpenCode](https://opencode.ai/) à l'intérieur de [CoiPond](https://coipond.ai/)
+- Harnais IA: j'utilise [OpenCode](https://opencode.ai/) à l'intérieur de [Coi](https://coipond.ai/)
 
 ## Services
 
@@ -78,7 +81,7 @@ Je paie pour utiliser les services suivants :
 - Notes : [Obsidian Sync](https://obsidian.md/sync)
 - Moteur de recherche : [Kagi](https://kagi.com/settings?p=billing_plan)
 - Gestionnaire de mots de passe : [Bitwarden](https://bitwarden.com/)
-- Modèles d'IA : [Mistral Pro](https://mistral.ai/pricing/)
+- Modèles d'IA : un modèle poids ouverts via [Scaleway Generative APIs](https://www.scaleway.com/en/generative-apis/)
 - VPN: [Tailscale + Mullvad](https://tailscale.com/mullvad)
 - Sauvegardes : je délègue les sauvegardes de mon NAS au service [C2 Storage](https://c2.synology.com/en-global/storage/overview)
 
